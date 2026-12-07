@@ -1,6 +1,6 @@
 // Service worker: saves the app's files on the phone so it opens without internet.
 // When you change the app, bump the version number so phones get the new files.
-const CACHE = "tracker-v1";
+const CACHE = "trackme-v2";
 const FILES = ["./", "index.html", "manifest.webmanifest",
                "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
 
